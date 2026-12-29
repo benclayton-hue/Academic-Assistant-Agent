@@ -1,0 +1,37 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & OAuth credentials (Gemini API, Telegram bot, Gmail OAuth)
+.env
+.env.*
+!.env.example
+client_secret.json
+client_secret*.json
+token.json
+credentials.json
+apis.txt
+
+# Course syllabi (local PDF & HTML files)
+syllabuses/
+
+# Local databases & polling logs
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+logs/
+
+# OS & editor files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
